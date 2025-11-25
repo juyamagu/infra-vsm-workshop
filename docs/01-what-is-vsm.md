@@ -326,4 +326,4 @@ Value Stream Mapping は、インフラ運用の「見えない無駄」を可�
 
 ---
 
-**次のステップ**: 実際に仮想企業のフローを使って、VSM を作成してみましょう! 📊
+[次のステップ: Value Stream Mapping (VSM) の流れ](./02-how-to-vsm.md)

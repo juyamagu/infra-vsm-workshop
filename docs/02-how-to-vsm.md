@@ -1,4 +1,4 @@
-# 2. VSM の流れ
+# Value Stream Mapping (VSM) の流れ
 
 このセクションでは、VSM (Value Stream Mapping) を行う手順を実践的に学びます。
 
